@@ -9,13 +9,13 @@ export const PERSON = {
   email: "wudneh.tilahun@dbtu.edu.et",
   phone: "+251 938 234 343",
   timezone: "Africa/Addis_Ababa",
-  lastUpdated: "September 2026",
+  lastUpdated: "December 2026",
   // Social links
   orcid: "https://orcid.org/0000-0002-4335-3741",
   youtube: "https://www.youtube.com/@hybridmathhub",
   youtubeHandle: "@hybridmathhub",
-  github: "https://github.com/",
-  linkedin: "https://www.linkedin.com/",
+  github: "https://github.com/wud2hagie",
+  linkedin: "https://linkedin.com/in/wudneh.t",
   twitter: "https://twitter.com/",
   // Academic portfolio (the other site)
   academicPortfolio: "https://wudnehtm-mengist.netlify.app/",
@@ -34,13 +34,14 @@ export const ABOUT = {
   heading: "About Me",
   paragraphs: [
     "I'm a mathematics lecturer and researcher based in Debre Tabor, Ethiopia. By day, I teach undergraduate courses in numerical analysis, calculus, and differential equations at Debre Tabor University. By night, I write, build educational content, and explore how digital tools can make mathematics more approachable.",
-    "My research focuses on spline collocation methods for solving nonlinear and singularly perturbed differential equations — work that has appeared in Springer's Arabian Journal of Mathematics. I'm particularly interested in how adaptive mesh refinement can capture sharp gradients with fewer grid points.",
-    "Beyond the classroom and the code editor, I run The Hybrid Math Hub, a YouTube channel dedicated to evidence-based multimedia learning principles and Universal Design for Learning (UDL). I believe great teaching is a craft — one that pairs mathematical rigor with genuine care for the learner.",
+    "My research focuses on spline collocation methods for nonlinear and singularly perturbed differential equations. My work includes a 2019 peer-reviewed publication in Springer's Arabian Journal of Mathematics and a 2026 accepted paper on a quintic B-spline collocation method for Burgers' equation. A further adaptive B-spline framework for singularly perturbed boundary value problems has been accepted and is in production at the Journal of Interdisciplinary Science and Technology.",
+    "I am also registered for PhD studies in Mathematics at Bahir Dar University (September 2026). Beyond the classroom, I run The Hybrid Math Hub and build digital learning and software projects, including ExamPrep Ethiopia. I believe great teaching pairs mathematical rigor with genuine care for the learner.",
   ],
   facts: [
     { label: "Based in", value: "Debre Tabor, Ethiopia" },
     { label: "Working since", value: "2011" },
     { label: "Focus", value: "Numerical Analysis" },
+    { label: "Doctoral study", value: "PhD Mathematics — BDU" },
     { label: "Languages", value: "Amharic, English" },
   ],
 } as const;
@@ -52,10 +53,10 @@ export const NOW = {
   items: [
     {
       category: "Research",
-      title: "Adaptive B-Spline Collocation Framework",
+      title: "Accepted Adaptive B-Spline Collocation Framework",
       description:
-        "Finalizing revisions on a manuscript proposing an adaptive B-spline collocation method for singularly perturbed boundary value problems. Currently under review at the Journal of Interdisciplinary Science and Technology (JIST).",
-      status: "Under review",
+        "The manuscript on singularly perturbed boundary value problems with boundary layers has been accepted and is in production at the Journal of Interdisciplinary Science and Technology, 1(2), 1–10.",
+      status: "Accepted · in production",
     },
     {
       category: "Teaching",
@@ -63,6 +64,13 @@ export const NOW = {
       description:
         "Teaching the introductory Calculus I course at Debre Tabor University, integrating blended learning modules on Open edX with traditional lecture format.",
       status: "In progress",
+    },
+    {
+      category: "Learning",
+      title: "PhD Studies in Mathematics — Bahir Dar University",
+      description:
+        "Registered for doctoral studies in Mathematics in September 2026, with research interests in numerical analysis, iterative algorithms, and rigorous computational methods.",
+      status: "Registered · 2026",
     },
     {
       category: "Writing",
@@ -170,15 +178,15 @@ export const PROJECTS = {
       metrics: "1,212 accesses · 13 citations",
     },
     {
-      title: "Adaptive B-Spline Collocation Framework",
-      year: "2025",
+      title: "Adaptive B-Spline Collocation Framework for Singularly Perturbed Boundary Value Problems",
+      year: "2026",
       category: "Research",
       description:
-        "Manuscript under review at the Journal of Interdisciplinary Science and Technology (JIST). Proposes an adaptive mesh refinement framework for singularly perturbed boundary value problems, achieving high precision near boundary layers with fewer grid points.",
+        "Accepted and in production at the Journal of Interdisciplinary Science and Technology, 1(2), 1–10. Develops an adaptive B-spline collocation framework for singularly perturbed boundary value problems with boundary layers.",
       tags: ["B-Splines", "Singular Perturbation", "Adaptive Methods"],
       link: "https://www.dtujist.com/",
       linkLabel: "View at JIST",
-      metrics: "Under review",
+      metrics: "Accepted · in production",
     },
     {
       title: "The Hybrid Math Hub — YouTube Channel",
@@ -223,6 +231,39 @@ export const PROJECTS = {
       link: null,
       linkLabel: null,
       metrics: "Regional framework",
+    },
+    {
+      title: "Quintic B-Spline Collocation Method for Solving Burgers' Equation",
+      year: "2026",
+      category: "Research",
+      description:
+        "Accepted by the Journal of Applied Mathematics (Article 1202937); acceptance recorded on 17 November 2026. Extends my research in spline-based collocation methods for nonlinear differential equations.",
+      tags: ["B-Splines", "Burgers' Equation", "Numerical Analysis", "PDEs"],
+      link: "https://doi.org/10.1155/2026/1202937",
+      linkLabel: "Journal article",
+      metrics: "Accepted · 17 November 2026",
+    },
+    {
+      title: "ExamPrep Ethiopia",
+      year: "2026 — Present",
+      category: "Digital Education",
+      description:
+        "Founder and developer of an online examination-preparation platform for Ethiopian learners, with exam-specific practice, structured study resources, learner accounts, subscriptions, and payment workflows.",
+      tags: ["Django", "Python", "EdTech", "Assessment"],
+      link: "https://exam.org.et",
+      linkLabel: "Visit platform",
+      metrics: "Live platform",
+    },
+    {
+      title: "AI-Assisted Predictive Maintenance",
+      year: "2026",
+      category: "Applied AI",
+      description:
+        "Machine-learning experiments using the UCI AI4I 2020 predictive-maintenance dataset. HistGradientBoosting achieved a PR-AUC of 0.8065 in the reported evaluation.",
+      tags: ["Machine Learning", "Python", "Predictive Maintenance"],
+      link: "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset",
+      linkLabel: "Dataset",
+      metrics: "PR-AUC 0.8065",
     },
   ],
 } as const;
