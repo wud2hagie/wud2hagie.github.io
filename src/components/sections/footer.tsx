@@ -74,7 +74,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href={PERSON.academicPortfolio}
+                  href="https://www.exam.org.et"
                   target="_blank"
                   rel="noreferrer noopener"
                   className="text-muted-foreground hover:text-neon transition-colors"
