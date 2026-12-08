@@ -18,7 +18,8 @@ export const PERSON = {
   linkedin: "https://linkedin.com/in/wudneh.t",
   twitter: "https://twitter.com/",
   // Academic portfolio (the other site)
-  academicPortfolio: "https://wudnehtm-mengist.netlify.app/",
+  academicPortfolio: "https://portfolio.exam.org.et/",
+  examPrep: "https://www.exam.org.et",
 } as const;
 
 export const HERO = {
@@ -365,11 +366,11 @@ export const SOCIAL_LINKS = [
     description: "Available weekdays 9 AM — 6 PM East Africa Time",
   },
   {
-    name: "Academic Portfolio",
-    handle: "wudnehtm-mengist.netlify.app",
-    href: "https://wudnehtm-mengist.netlify.app/",
+    name: "ExamPrep Ethiopia",
+    handle: "www.exam.org.et",
+    href: "https://www.exam.org.et",
     icon: "external",
-    description: "Full academic portfolio with research, publications, and CV",
+    description: "Ethiopian exam preparation, practice questions, and study resources",
   },
 ] as const;
 
@@ -381,4 +382,5 @@ export const NAV_LINKS = [
   { href: "#uses", label: "Uses" },
   { href: "#gallery", label: "Gallery" },
   { href: "#contact", label: "Contact" },
+  { href: "https://www.exam.org.et", label: "ExamPrep Ethiopia" },
 ] as const;
