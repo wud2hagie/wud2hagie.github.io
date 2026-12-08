@@ -79,7 +79,7 @@ export function Footer() {
                   rel="noreferrer noopener"
                   className="text-muted-foreground hover:text-neon transition-colors"
                 >
-                  Academic Portfolio
+                  ExamPrep Ethiopia
                 </a>
               </li>
             </ul>
