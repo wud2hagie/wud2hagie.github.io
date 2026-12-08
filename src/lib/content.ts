@@ -239,8 +239,8 @@ export const PROJECTS = {
       description:
         "Accepted by the Journal of Applied Mathematics (Article 1202937); acceptance recorded on 17 November 2026. Extends my research in spline-based collocation methods for nonlinear differential equations.",
       tags: ["B-Splines", "Burgers' Equation", "Numerical Analysis", "PDEs"],
-      link: "https://doi.org/10.1155/2026/1202937",
-      linkLabel: "Journal article",
+      link: null,
+      linkLabel: null,
       metrics: "Accepted · 17 November 2026",
     },
     {
