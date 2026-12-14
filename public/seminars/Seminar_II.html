@@ -143,7 +143,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
 @media(max-height:700px){.slide{justify-content:flex-start;padding-top:7vh;padding-bottom:9vh}.slide h2{font-size:clamp(1.8rem,3.5vw,3rem)}.slide ul li{margin:7px 0;line-height:1.25}}
 
 
-/* Final layout correction: overflow-safe dense slides and centered bookends. */
+/* Corrected dense-slide layout: target descendants, not the slide roots. */
 .slide#s1, .slide#s47 {
   justify-content: safe center !important;
   align-items: center;
@@ -155,55 +155,63 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
   max-width: min(100%, 58rem);
 }
 .slide#s1 .hint { text-align: center; }
-#s13, #s40, #s42 {
+
+:is(#s13, #s40, #s42) {
   justify-content: flex-start !important;
   padding: clamp(5.5rem, 7vh, 6.5rem) clamp(1.25rem, 4vw, 3.5rem) clamp(5rem, 7vh, 6rem) !important;
   gap: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
-#s13, #s40, #s42 h2 {
+:is(#s13, #s40, #s42) h2 {
   font-size: clamp(1.75rem, 3.25vw, 3.15rem);
   line-height: 1.06;
   margin-bottom: clamp(8px, 1.1vh, 14px);
 }
-#s13, #s40, #s42 .kicker { margin-bottom: clamp(5px, .7vh, 9px); }
-#s13, #s40, #s42 ul li {
+:is(#s13, #s40, #s42) .kicker { margin-bottom: clamp(5px, .7vh, 9px); }
+:is(#s13, #s40, #s42) ul li {
   font-size: clamp(1rem, 1.48vw, 1.38rem);
   line-height: 1.22;
   margin: clamp(4px, .65vh, 8px) 0;
 }
-#s13, #s40, #s42 .math-block {
+:is(#s13, #s40, #s42) .math-block {
   font-size: clamp(.95rem, 1.35vw, 1.28rem);
   line-height: 1.2;
   padding: clamp(7px, .9vh, 11px) clamp(10px, 1.2vw, 16px);
   margin: clamp(5px, .65vh, 8px) 0;
   overflow-x: auto;
 }
-#s13, #s40, #s42 .demo, #s13, #s40, #s42 .advanced-lab {
+:is(#s13, #s40, #s42) .demo,
+:is(#s13, #s40, #s42) .advanced-lab {
   margin-top: clamp(6px, .8vh, 10px);
   padding: clamp(8px, .9vh, 12px) clamp(10px, 1.2vw, 16px);
 }
-#s13, #s40, #s42 .demo canvas { max-height: 130px; width: auto; }
-#s13, #s40, #s42 .demo-ctrl, #s13, #s40, #s42 .lab-controls {
+:is(#s13, #s40, #s42) .demo canvas { max-height: 130px; width: auto; }
+:is(#s13, #s40, #s42) .demo-ctrl,
+:is(#s13, #s40, #s42) .lab-controls {
   gap: 5px 10px;
   margin: 6px 0;
 }
-#s13, #s40, #s42 .lab-head { margin-bottom: 4px; }
-#s13, #s40, #s42 .advanced-lab p { margin: 4px 0; line-height: 1.2; }
-#s13, #s40, #s42 .mtable { margin-top: 6px; font-size: clamp(.78rem, 1vw, 1rem); }
-#s13, #s40, #s42 .mtable th, #s13, #s40, #s42 .mtable td { padding: 4px 8px; line-height: 1.15; }
+:is(#s13, #s40, #s42) .lab-head { margin-bottom: 4px; }
+:is(#s13, #s40, #s42) .advanced-lab p { margin: 4px 0; line-height: 1.2; }
+:is(#s13, #s40, #s42) .mtable { margin-top: 6px; font-size: clamp(.78rem, 1vw, 1rem); }
+:is(#s13, #s40, #s42) .mtable th,
+:is(#s13, #s40, #s42) .mtable td { padding: 4px 8px; line-height: 1.15; }
+
 @media (max-height: 760px) {
   .slide#s1, .slide#s47 { justify-content: safe center !important; }
-  #s13, #s40, #s42 { padding-top: 4.8rem !important; padding-bottom: 4.4rem !important; }
-  #s13, #s40, #s42 h2 { font-size: clamp(1.55rem, 2.8vw, 2.6rem); }
-  #s13, #s40, #s42 ul li { font-size: clamp(.92rem, 1.25vw, 1.15rem); margin: 3px 0; }
-  #s13, #s40, #s42 .math-block { font-size: clamp(.85rem, 1.1vw, 1.05rem); margin: 3px 0; padding: 5px 8px; }
-  #s13, #s40, #s42 .advanced-lab p { font-size: .92rem; }
+  :is(#s13, #s40, #s42) { padding-top: 4.8rem !important; padding-bottom: 4.4rem !important; }
+  :is(#s13, #s40, #s42) h2 { font-size: clamp(1.55rem, 2.8vw, 2.6rem); }
+  :is(#s13, #s40, #s42) ul li { font-size: clamp(.92rem, 1.25vw, 1.15rem); margin: 3px 0; }
+  :is(#s13, #s40, #s42) .math-block { font-size: clamp(.85rem, 1.1vw, 1.05rem); margin: 3px 0; padding: 5px 8px; }
+  :is(#s13, #s40, #s42) .advanced-lab p { font-size: .92rem; }
 }
 @media (max-width: 760px) {
   .slide#s1, .slide#s47 { justify-content: safe center !important; }
-  #s13, #s40, #s42 { padding: 5.2rem 1rem 5rem !important; }
-  #s13, #s40, #s42 .mtable { font-size: .75rem; }
-  #s13, #s40, #s42 .mtable th, #s13, #s40, #s42 .mtable td { padding: 4px 5px; }
+  :is(#s13, #s40, #s42) { padding: 5.2rem 1rem 5rem !important; }
+  :is(#s13, #s40, #s42) .mtable { font-size: .75rem; }
+  :is(#s13, #s40, #s42) .mtable th,
+  :is(#s13, #s40, #s42) .mtable td { padding: 4px 5px; }
 }
 
 </style></head><body><div id='progress'></div><div id='topbar'><span class='deck'>Seminar II — AI in Transforming Mathematics Education · Wudneh Tilahun Mengist, MSc</span><span id='secname'></span></div><section class="slide title-slide" id="s1"><div class="series">Mathematics in the Age of AI — Premium Academic Seminar Series</div><h1>Artificial Intelligence and Machine Learning in Transforming Mathematics Education</h1><div class="subtitle">A research seminar on intelligent tutoring, knowledge tracing, adaptive feedback, assessment and academic integrity — with systematic-review evidence and an implementation pathway for Ethiopian higher education.</div><div class="presenter"><b>Wudneh Tilahun Mengist, MSc</b><br><span class="role">Lecturer, Department of Mathematics<br>Debre Tabor University, Ethiopia</span><br><span class="role">✉ wudneh.tilahun@dbtu.edu.et</span></div><div class="hint">Press <b>→</b> or <b>Space</b> to begin · <b>F</b> fullscreen · <b>O</b> outline</div></section><section class="slide" id="s2"><div class="kicker">Roadmap</div><h2>Clickable Outline</h2><div class="roadmap-grid"><a href="#s3" data-go="3"><span>Opening &amp; Motivation</span><span class='rng'>Slides 3–5</span></a><a href="#s6" data-go="6"><span>How Learning Happens</span><span class='rng'>Slides 6–8</span></a><a href="#s9" data-go="9"><span>AI Technologies for Education</span><span class='rng'>Slides 9–14</span></a><a href="#s15" data-go="15"><span>Feedback &amp; Personalization</span><span class='rng'>Slides 15–20</span></a><a href="#s21" data-go="21"><span>Problem Solving, Proof &amp; Modelling</span><span class='rng'>Slides 21–25</span></a><a href="#s26" data-go="26"><span>Assessment &amp; Integrity</span><span class='rng'>Slides 26–28</span></a><a href="#s29" data-go="29"><span>Measurement &amp; Evidence</span><span class='rng'>Slides 29–33</span></a><a href="#s34" data-go="34"><span>Risks &amp; Responsible AI</span><span class='rng'>Slides 34–37</span></a><a href="#s38" data-go="38"><span>Ethiopian Context &amp; Implementation</span><span class='rng'>Slides 38–40</span></a><a href="#s41" data-go="41"><span>Research Agenda &amp; Conclusions</span><span class='rng'>Slides 41–45</span></a></div></section><section class="slide" id="s3"><div class="kicker">Opening &amp; Motivation · Opening</div><h2>AI in Transforming Mathematics Education</h2><ul><li>The goal is not to replace mathematics teachers.</li><li>It is to use intelligent systems to support mathematical thinking, feedback, inclusion, and evidence-informed teaching.</li><li>This seminar examines what the research actually shows — and what it does not yet show.</li></ul></section><section class="slide" id="s4"><div class="kicker">Opening &amp; Motivation · Framing</div><h2>A Central Educational Question</h2><ul><li>How can AI help learners develop durable mathematical understanding rather than merely obtain correct answers?</li><li>Speed of answers is easy to measure; quality of understanding is harder — and more important.</li><li>Every tool in this seminar will be judged against that distinction.</li></ul></section><section class="slide" id="s5"><div class="kicker">Opening &amp; Motivation · Context</div><h2>The Learning Challenge</h2><ul><li>Large classes, diverse prior knowledge, limited feedback time, and uneven access to resources complicate mathematics teaching.</li><li>These constraints are structural, not personal — teachers cannot multiply themselves.</li><li>AI is attractive precisely where the constraint is individual attention at scale.</li></ul></section><section class="slide" id="s6"><div class="kicker">How Learning Happens · Learning Theory</div><h2>What Counts as Mathematical Understanding?</h2><ul><li>Understanding includes concepts, procedures, representations, reasoning, proof, modelling, communication, and transfer to unfamiliar problems.</li><li>Getting the right answer is evidence of understanding only when the reasoning supports it.</li><li>Assessment and AI design must therefore look inside the solution, not only at its endpoint.</li></ul></section><section class="slide" id="s7"><div class="kicker">How Learning Happens · Cognition</div><h2>Mathematical Cognition</h2><ul><li>Learners coordinate symbols, language, diagrams, spatial reasoning, and prior knowledge.</li><li>Errors are not merely noise: patterns in them can reveal aspects of a learner's current thinking.</li><li>A cognitive view of errors is exactly what makes machine diagnosis of mistakes possible.</li></ul></section><section class="slide" id="s8"><div class="kicker">How Learning Happens · Diagnosis</div><h2>Misconceptions Are Informative</h2><ul><li>A wrong answer may arise from a sign error, a faulty concept, a procedural gap, or a misread question.</li><li>Feedback should diagnose, not merely mark.</li><li>The same red cross can hide four completely different learning needs.</li></ul></section><section class="slide" id="s9"><div class="kicker">AI Technologies for Education · AI Literacy</div><h2>AI: Capabilities and Boundaries</h2><ul><li>AI can classify patterns, generate explanations, and adapt practice.</li><li>It can also hallucinate, reproduce bias, and produce convincing but invalid reasoning.</li><li>AI literacy for teachers means knowing both lists — capabilities and failure modes — as factual knowledge.</li></ul></section><section class="slide" id="s10"><div class="kicker">AI Technologies for Education · Taxonomy</div><h2>A Taxonomy of Educational AI</h2><ul><li>Rule-based systems, intelligent tutoring systems, learning analytics, recommendation systems, generative AI, and multimodal tools serve different purposes.</li><li>Different technologies carry different evidence bases and different risks.</li><li>'AI in education' is not one thing — it is a family of tools with distinct designs.</li></ul></section><section class="slide" id="s11"><div class="kicker">AI Technologies for Education · Architecture</div><h2>Intelligent Tutoring Systems</h2><ul><li>A tutor typically models four things: domain knowledge, learner state, instructional strategy, and the interface.</li><li>The 'model—learner—pedagogy—interface' quadrilateral is the classical ITS architecture.</li><li>Each component is a research field in itself; the integration is the engineering achievement.</li></ul><div class="math-block">$$\text{ITS} = \langle \, \text{domain model},\ \text{learner model},\ \text{pedagogical model},\ \text{interface} \, \rangle$$</div></section><section class="slide" id="s12"><div class="kicker">AI Technologies for Education · Learner Model</div><h2>Learner Modelling</h2><ul><li>A learner model estimates what a student knows or can do.</li><li>It is a fallible inference from observed responses — not a complete picture of the person.</li><li>Every adaptive decision inherits the uncertainty of this estimate.</li></ul></section><section class="slide" id="s13"><div class="kicker">AI Technologies for Education · Learner Model</div><h2>Knowledge Tracing</h2><ul><li>Bayesian knowledge tracing (Corbett &amp; Anderson, 1995): $P(L_n)$ — probability of mastery before the current response · $P(S)$ — slip probability · $P(G)$ — guess probability · $P(T)$ — probability of learning between opportunities.</li><li>Illustrative values only (not empirical findings): $P(L)=0.10,\ P(S)=0.10,\ P(G)=0.15,\ P(T)=0.20$ — one correct answer updates $P(L\mid C)=0.40$, and the learning step then gives $0.40+0.60\times0.20=0.52$.</li></ul><div class="math-block">$$P(L_n\mid C)=\frac{P(L_n)(1-P(S))}{P(L_n)(1-P(S))+(1-P(L_n))\,P(G)}\qquad P(L_n\mid I)=\frac{P(L_n)\,P(S)}{P(L_n)\,P(S)+(1-P(L_n))(1-P(G))}$$</div><div class="math-block">$$P(L_{n+1})=P(L_n\mid \text{response})+\big[1-P(L_n\mid \text{response})\big]\,P(T)$$</div>
