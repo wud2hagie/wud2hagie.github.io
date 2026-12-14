@@ -411,7 +411,7 @@ function initAttention(){
       ctx.fillStyle='#E8ECF4'; ctx.font='11px sans-serif';
       ctx.fillText(w[i].toFixed(2),i*bw+bw/2,H-38-h-6);
     });
-    document.getElementById('at-read').innerHTML='Softmax(QKᵀ/√d_k · temperature '+T.toFixed(1)+') — entropy <b>'+H0.toFixed(2)+' bits</b> (0 = fully focused, log₂6 ≈ 2.58 = uniform).';
+    document.getElementById('at-read').innerHTML='Softmax(illustrative scores / T, T='+T.toFixed(1)+') — entropy <b>'+H0.toFixed(2)+' bits</b> (0 = fully focused, log₂6 ≈ 2.58 = uniform).';
   }
   document.getElementById('at-t').addEventListener('input',draw); draw();
 }
