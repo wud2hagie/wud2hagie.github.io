@@ -3,6 +3,8 @@ import { ReadingProgress } from "@/components/micro/read-progress";
 import { Hero } from "@/components/sections/hero";
 import { About } from "@/components/sections/about";
 import { NowPage } from "@/components/sections/now";
+import { Research } from "@/components/sections/research";
+import { Teaching } from "@/components/sections/teaching";
 import { Projects } from "@/components/sections/projects";
 import { Seminars } from "@/components/sections/seminars";
 import { Blog } from "@/components/sections/blog";
@@ -21,6 +23,8 @@ export default function Home() {
         <Hero />
         <About />
         <NowPage />
+        <Research />
+        <Teaching />
         <Projects />
         <Seminars />
         <Blog />
