@@ -143,6 +143,70 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
 @media(max-width:760px){.slide{padding:10vh 5vw 13vh;justify-content:flex-start}.slide h2{font-size:clamp(1.8rem,7vw,2.7rem)}.slide ul li{font-size:clamp(1.1rem,4vw,1.35rem)}.lab-controls{align-items:flex-start;flex-direction:column}}
 @media(max-height:700px){.slide{justify-content:flex-start;padding-top:7vh;padding-bottom:9vh}.slide h2{font-size:clamp(1.8rem,3.5vw,3rem)}.slide ul li{margin:7px 0;line-height:1.25}}
 
+
+/* Final layout correction: overflow-safe dense slides and centered bookends. */
+.slide#s1, .slide#s51 {
+  justify-content: safe center !important;
+  align-items: center;
+  text-align: center;
+}
+.slide#s1 .presenter, .slide#s51 .presenter {
+  text-align: left;
+  width: fit-content;
+  max-width: min(100%, 58rem);
+}
+.slide#s1 .hint { text-align: center; }
+#s13, #s40, #s42 {
+  justify-content: flex-start !important;
+  padding: clamp(5.5rem, 7vh, 6.5rem) clamp(1.25rem, 4vw, 3.5rem) clamp(5rem, 7vh, 6rem) !important;
+  gap: 0;
+}
+#s13, #s40, #s42 h2 {
+  font-size: clamp(1.75rem, 3.25vw, 3.15rem);
+  line-height: 1.06;
+  margin-bottom: clamp(8px, 1.1vh, 14px);
+}
+#s13, #s40, #s42 .kicker { margin-bottom: clamp(5px, .7vh, 9px); }
+#s13, #s40, #s42 ul li {
+  font-size: clamp(1rem, 1.48vw, 1.38rem);
+  line-height: 1.22;
+  margin: clamp(4px, .65vh, 8px) 0;
+}
+#s13, #s40, #s42 .math-block {
+  font-size: clamp(.95rem, 1.35vw, 1.28rem);
+  line-height: 1.2;
+  padding: clamp(7px, .9vh, 11px) clamp(10px, 1.2vw, 16px);
+  margin: clamp(5px, .65vh, 8px) 0;
+  overflow-x: auto;
+}
+#s13, #s40, #s42 .demo, #s13, #s40, #s42 .advanced-lab {
+  margin-top: clamp(6px, .8vh, 10px);
+  padding: clamp(8px, .9vh, 12px) clamp(10px, 1.2vw, 16px);
+}
+#s13, #s40, #s42 .demo canvas { max-height: 130px; width: auto; }
+#s13, #s40, #s42 .demo-ctrl, #s13, #s40, #s42 .lab-controls {
+  gap: 5px 10px;
+  margin: 6px 0;
+}
+#s13, #s40, #s42 .lab-head { margin-bottom: 4px; }
+#s13, #s40, #s42 .advanced-lab p { margin: 4px 0; line-height: 1.2; }
+#s13, #s40, #s42 .mtable { margin-top: 6px; font-size: clamp(.78rem, 1vw, 1rem); }
+#s13, #s40, #s42 .mtable th, #s13, #s40, #s42 .mtable td { padding: 4px 8px; line-height: 1.15; }
+@media (max-height: 760px) {
+  .slide#s1, .slide#s51 { justify-content: safe center !important; }
+  #s13, #s40, #s42 { padding-top: 4.8rem !important; padding-bottom: 4.4rem !important; }
+  #s13, #s40, #s42 h2 { font-size: clamp(1.55rem, 2.8vw, 2.6rem); }
+  #s13, #s40, #s42 ul li { font-size: clamp(.92rem, 1.25vw, 1.15rem); margin: 3px 0; }
+  #s13, #s40, #s42 .math-block { font-size: clamp(.85rem, 1.1vw, 1.05rem); margin: 3px 0; padding: 5px 8px; }
+  #s13, #s40, #s42 .advanced-lab p { font-size: .92rem; }
+}
+@media (max-width: 760px) {
+  .slide#s1, .slide#s51 { justify-content: safe center !important; }
+  #s13, #s40, #s42 { padding: 5.2rem 1rem 5rem !important; }
+  #s13, #s40, #s42 .mtable { font-size: .75rem; }
+  #s13, #s40, #s42 .mtable th, #s13, #s40, #s42 .mtable td { padding: 4px 5px; }
+}
+
 </style></head><body><div id='progress'></div><div id='topbar'><span class='deck'>Seminar I — Mathematical Foundations of AI · Wudneh Tilahun Mengist, MSc</span><span id='secname'></span></div><section class="slide title-slide" id="s1"><div class="series">Mathematics in the Age of AI — Premium Academic Seminar Series</div><h1>From Mathematical Foundations to Artificial Intelligence: The Role of Mathematics in the AI Revolution</h1><div class="subtitle">A research seminar on the linear algebra, calculus, probability and optimization that make modern AI possible — with interactive demonstrations and real applications in health, agriculture and transport.</div><div class="presenter"><b>Wudneh Tilahun Mengist, MSc</b><br><span class="role">Lecturer, Department of Mathematics<br>Debre Tabor University, Ethiopia</span><br><span class="role">✉ wudneh.tilahun@dbtu.edu.et</span></div><div class="hint">Press <b>→</b> or <b>Space</b> to begin · <b>F</b> fullscreen · <b>O</b> outline</div></section><section class="slide" id="s2"><div class="kicker">Roadmap</div><h2>Clickable Outline</h2><div class="roadmap-grid"><a href="#s3" data-go="3"><span>Orientation</span><span class='rng'>Slides 3–7</span></a><a href="#s8" data-go="8"><span>Linear Algebra &amp; Representation</span><span class='rng'>Slides 8–15</span></a><a href="#s16" data-go="16"><span>Calculus &amp; Optimization</span><span class='rng'>Slides 16–22</span></a><a href="#s23" data-go="23"><span>Probability &amp; Statistics</span><span class='rng'>Slides 23–31</span></a><a href="#s32" data-go="32"><span>Learning Dynamics</span><span class='rng'>Slides 32–38</span></a><a href="#s39" data-go="39"><span>Deep Networks &amp; Attention</span><span class='rng'>Slides 39–43</span></a><a href="#s44" data-go="44"><span>Applications in the Real World</span><span class='rng'>Slides 44–47</span></a><a href="#s48" data-go="48"><span>Responsible AI &amp; Conclusions</span><span class='rng'>Slides 48–49</span></a></div></section><section class="slide" id="s3"><div class="kicker">Orientation</div><h2>The Mathematical Engine of AI</h2><ul><li>AI systems learn patterns from data by representing information, defining objectives, and optimizing parameters.</li><li>Mathematics makes every step explicit and testable — nothing is hidden in the machine.</li><li>Three pillars drive the whole seminar: linear algebra, calculus, and probability.</li></ul></section><section class="slide" id="s4"><div class="kicker">Orientation</div><h2>Why Mathematics Matters</h2><ul><li>A model is a mathematical function: $\hat{y} = f_\theta(x)$ with parameters $\theta$.</li><li>Training is an optimization problem; prediction is an inference problem; evaluation is a statistical problem.</li><li>Without the mathematics, AI results cannot be interpreted, audited, or trusted.</li></ul><div class="math-block">$$\text{model: } \hat{y}=f_\theta(x) \qquad \text{training: } \min_\theta L(\theta) \qquad \text{evaluation: } \mathbb{E}[\text{error}]$$</div></section><section class="slide" id="s5"><div class="kicker">Orientation</div><h2>From Data to Decision</h2><ul><li>A practical AI pipeline: collect and represent data → choose a model → define a loss → optimize parameters → evaluate uncertainty → make a decision.</li><li>Each arrow in the pipeline is a mathematical operation with explicit assumptions.</li><li>Weaknesses compound: noisy representation + wrong loss + careless evaluation produce confident but wrong decisions.</li></ul></section><section class="slide" id="s6"><div class="kicker">Orientation</div><h2>What Does It Mean to Learn?</h2><ul><li>Learning means selecting parameters $\theta$ so that the model $f_\theta$ maps inputs $x$ to useful outputs $y$.</li><li>The crucial word is generalization: performing well beyond the examples seen in training.</li><li>Memorizing the training set is easy; discovering structure that transfers is the actual goal.</li></ul></section><section class="slide" id="s7"><div class="kicker">Orientation</div><h2>A Unifying Notation</h2><ul><li>Dataset: $D=\{(x_i, y_i)\}_{i=1}^{n}$ with observations $x_i$ and targets $y_i$.</li><li>Model: $\hat{y} = f_\theta(x)$; the loss averages pointwise errors over the dataset.</li><li>The central task: find parameters that perform well on unseen data, not only on $D$.</li></ul><div class="math-block">$$L(\theta)=\frac{1}{n}\sum_{i=1}^{n}\ell\big(f_\theta(x_i),y_i\big)$$</div></section><section class="slide" id="s8"><div class="kicker">Linear Algebra &amp; Representation · Linear Algebra</div><h2>Vectors as Data</h2><ul><li>A feature vector $x \in \mathbb{R}^d$ stores measurable properties of one observation.</li><li>For a crop plot: rainfall, soil pH, temperature, and fertilizer use become four coordinates.</li><li>The art of representation: choosing features that make the target pattern visible to the model.</li></ul></section><section class="slide" id="s9"><div class="kicker">Linear Algebra &amp; Representation · Linear Algebra</div><h2>Geometry of Feature Space</h2><ul><li>Each observation is a point in a high-dimensional space; a dataset is a point cloud.</li><li>Similarity can be measured with Euclidean distance, angles (cosine), or learned metrics.</li><li>Geometry drives prediction: 'patients similar to this one', 'fields similar to this plot'.</li></ul><div class="math-block">$$\|x-z\|_2=\sqrt{\sum_{k=1}^{d}(x_k-z_k)^2} \qquad \cos\alpha=\frac{\langle x, z\rangle}{\|x\|\,\|z\|}$$</div></section><section class="slide" id="s10"><div class="kicker">Linear Algebra &amp; Representation · Linear Algebra</div><h2>Matrices Organize Information</h2><ul><li>A data matrix $X \in \mathbb{R}^{n \times d}$ stores $n$ observations and $d$ features.</li><li>Matrix operations let models process many examples simultaneously — the computational backbone of AI.</li><li>Modern hardware (especially GPUs) is designed to accelerate dense matrix operations such as these multiplications.</li></ul><div class="math-block">$$X=\begin{pmatrix} x_1^{\top} \\ \vdots \\ x_n^{\top} \end{pmatrix} \in \mathbb{R}^{n\times d}$$</div></section><section class="slide" id="s11"><div class="kicker">Linear Algebra &amp; Representation · Linear Algebra</div><h2>Linear Transformations</h2><ul><li>A layer computes $z = Wx + b$: the matrix $W$ rotates, scales, and combines features.</li><li>Learned $W$ decides which directions in feature space matter for the task.</li><li>Drag the sliders in the demo: watch the grid transform and find directions the map only stretches — eigenvectors.</li></ul>
 <div class="demo"><div class="demo-title">Interactive — Transform the Plane</div>
 <canvas id="mx-canvas" width="320" height="320"></canvas>
