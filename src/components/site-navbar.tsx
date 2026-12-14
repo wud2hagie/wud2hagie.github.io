@@ -35,12 +35,12 @@ export function Navbar() {
             </a>
 
             {/* Desktop nav */}
-            <div className="hidden md:flex items-center gap-6">
+            <div className="hidden md:flex items-center gap-3 lg:gap-4">
               {NAV_LINKS.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
-                  className="relative text-sm font-medium text-foreground/70 hover:text-foreground transition-colors group"
+                  className="relative text-xs font-medium text-foreground/70 hover:text-foreground transition-colors group"
                 >
                   {link.label}
                   <span className="absolute -bottom-1 left-0 h-px w-0 bg-neon transition-all duration-300 group-hover:w-full" />
