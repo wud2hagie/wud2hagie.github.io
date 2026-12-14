@@ -38,7 +38,13 @@ const COURSES = [
   },
 ];
 
-const INITIATIVES = [
+const INITIATIVES: {
+  icon: typeof MonitorPlay;
+  title: string;
+  description: string;
+  href?: string;
+  linkLabel?: string;
+}[] = [
   {
     icon: MonitorPlay,
     title: "Digital and blended learning",
