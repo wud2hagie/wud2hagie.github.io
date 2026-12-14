@@ -110,7 +110,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
 .mtable td:first-child{color:#F0B429;width:34%}
 
 /* Advanced presentation pass: high-density, large-format slide typography */
-.slide{max-width:none;width:100%;padding:8vh 5.2vw 10vh;overflow-y:auto;justify-content:center;scrollbar-width:thin}
+.slide{max-width:none;width:100%;padding:8vh 5.2vw 10vh;overflow-y:auto;justify-content:safe center;scrollbar-width:thin}
 .slide h2{font-size:clamp(2.15rem,4.1vw,4.25rem);line-height:1.08;margin-bottom:clamp(14px,2vh,26px)}
 .slide ul li{font-size:clamp(1.25rem,2.05vw,1.85rem);line-height:1.35;margin:clamp(8px,1.3vh,16px) 0;max-width:72em;padding-left:1.15em}
 .kicker{font-size:clamp(.95rem,1.35vw,1.25rem);margin-bottom:clamp(8px,1.2vh,16px)}
@@ -218,7 +218,8 @@ function toggleFS(){
 function toggleOutline(){document.getElementById('outline').classList.toggle('open');}
 
 document.addEventListener('click',function(e){
- var g=e.target.getAttribute&&e.target.getAttribute('data-go');
+ var target=e.target.closest?e.target.closest('[data-go]'):e.target;
+ var g=target&&target.getAttribute?target.getAttribute('data-go'):null;
  if(g){show(+g-1);document.getElementById('outline').classList.remove('open');}
 });
 var tx=null;
