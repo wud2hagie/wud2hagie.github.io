@@ -35,7 +35,7 @@ export const ABOUT = {
   heading: "About Me",
   paragraphs: [
     "I'm a mathematics lecturer and researcher based in Debre Tabor, Ethiopia. By day, I teach undergraduate courses in numerical analysis, calculus, and differential equations at Debre Tabor University. By night, I write, build educational content, and explore how digital tools can make mathematics more approachable.",
-    "My research focuses on spline collocation methods for nonlinear and singularly perturbed differential equations. My work includes a 2019 peer-reviewed publication in Springer's Arabian Journal of Mathematics and a 2026 accepted paper on a quintic B-spline collocation method for Burgers' equation. A further adaptive B-spline framework for singularly perturbed boundary value problems has been accepted and is in production at the Journal of Interdisciplinary Science and Technology.",
+    "My research focuses on spline collocation methods for nonlinear and singularly perturbed differential equations. My work includes a peer-reviewed article on quintic Hermite spline collocation for Burgers' equation and a 2026 article on a quintic B-spline collocation method. I also work on adaptive spline methods for singularly perturbed boundary value problems.",
     "I am also registered for PhD studies in Mathematics at Bahir Dar University (September 2026). Beyond the classroom, I run The Hybrid Math Hub and build digital learning and software projects, including ExamPrep Ethiopia. I believe great teaching pairs mathematical rigor with genuine care for the learner.",
   ],
   facts: [
@@ -54,10 +54,10 @@ export const NOW = {
   items: [
     {
       category: "Research",
-      title: "Accepted Adaptive B-Spline Collocation Framework",
+      title: "Adaptive B-Spline Collocation Research",
       description:
-        "The manuscript on singularly perturbed boundary value problems with boundary layers has been accepted and is in production at the Journal of Interdisciplinary Science and Technology, 1(2), 1–10.",
-      status: "Accepted · in production",
+        "Research on spline-based numerical methods for singularly perturbed boundary value problems with boundary layers.",
+      status: "Research focus",
     },
     {
       category: "Teaching",
@@ -169,14 +169,14 @@ export const PROJECTS = {
   items: [
     {
       title: "Quintic Hermite Spline Collocation for Burgers' Equation",
-      year: "2019",
+      year: "2020",
       category: "Research",
       description:
         "Peer-reviewed publication in Springer's Arabian Journal of Mathematics introducing a direct collocation scheme using quintic Hermite splines to solve the nonlinear Burgers' equation — bypassing the conventional Hopf-Cole transformation.",
       tags: ["Numerical Analysis", "Spline Collocation", "PDEs", "Springer"],
-      link: "https://link.springer.com/journal/40065",
+      link: "https://doi.org/10.1007/s40065-019-0237-9",
       linkLabel: "Read on Springer",
-      metrics: "1,212 accesses · 13 citations",
+      metrics: "Peer-reviewed · Springer Nature",
     },
     {
       title: "Adaptive B-Spline Collocation Framework for Singularly Perturbed Boundary Value Problems",
@@ -240,9 +240,9 @@ export const PROJECTS = {
       description:
         "Accepted by the Journal of Applied Mathematics (Article 1202937); acceptance recorded on 17 November 2026. Extends my research in spline-based collocation methods for nonlinear differential equations.",
       tags: ["B-Splines", "Burgers' Equation", "Numerical Analysis", "PDEs"],
-      link: null,
-      linkLabel: null,
-      metrics: "Accepted · 17 November 2026",
+      link: "https://doi.org/10.1155/jama/1202937",
+      linkLabel: "Read publication",
+      metrics: "Published · 2026",
     },
     {
       title: "ExamPrep Ethiopia",
@@ -377,6 +377,8 @@ export const SOCIAL_LINKS = [
 export const NAV_LINKS = [
   { href: "#about", label: "About" },
   { href: "#now", label: "Now" },
+  { href: "#research", label: "Research" },
+  { href: "#teaching", label: "Teaching" },
   { href: "#projects", label: "Projects" },
   { href: "#seminars", label: "Seminars" },
   { href: "#blog", label: "Writing" },
