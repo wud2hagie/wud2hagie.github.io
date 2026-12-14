@@ -1,0 +1,203 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematics in the Age of AI — Premium Academic Seminar Series</title>
+<meta name="description" content="A two-part university seminar series by Wudneh Tilahun Mengist, MSc — Debre Tabor University: the mathematical foundations of AI, and AI in transforming mathematics education.">
+<style>
+:root{--bg:#0A0F1E;--panel:rgba(17,26,51,.72);--ink:#E8ECF4;--dim:#B9C2D8;--gold:#D4AF37;--amber:#F0B429;--blue:#8FB7FF}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:
+ radial-gradient(1200px 700px at 80% -10%, rgba(212,175,55,.12), transparent 55%),
+ radial-gradient(1000px 600px at -10% 40%, rgba(63,81,181,.20), transparent 55%),
+ radial-gradient(900px 700px at 50% 120%, rgba(212,175,55,.08), transparent 60%),
+ var(--bg);
+ color:var(--ink);font-family:'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+#fx{position:fixed;inset:0;z-index:0;pointer-events:none}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.45;z-index:0;
+ background-image:linear-gradient(rgba(232,236,244,.03) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(232,236,244,.03) 1px,transparent 1px);background-size:56px 56px}
+main{position:relative;z-index:2}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;align-items:center;justify-content:space-between;
+ padding:16px 6vw;background:rgba(10,15,30,.75);backdrop-filter:blur(10px);border-bottom:1px solid rgba(212,175,55,.18)}
+.brand{font-family:Georgia,serif;color:var(--gold);font-weight:700;letter-spacing:.12em;font-size:1.05em;text-decoration:none}
+.brand span{color:var(--amber)}
+nav .links{display:flex;gap:26px;flex-wrap:wrap}
+nav .links a{color:var(--dim);text-decoration:none;font-size:.92em;letter-spacing:.04em}
+nav .links a:hover{color:var(--amber)}
+section{padding:110px 6vw 60px;max-width:1250px;margin:0 auto}
+.kick{color:var(--amber);letter-spacing:.3em;text-transform:uppercase;font-size:.8em;margin-bottom:18px}
+h1{font-family:Georgia,serif;font-weight:700;color:var(--gold);font-size:clamp(2.4em,5.6vw,4.2em);line-height:1.1;margin-bottom:22px;max-width:20em}
+.lede{color:var(--dim);font-size:clamp(1.05em,1.9vw,1.3em);max-width:44em;margin-bottom:34px}
+.chip-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:40px}
+.chip{border:1px solid rgba(212,175,55,.4);border-radius:999px;padding:6px 16px;font-size:.85em;color:var(--ink);background:rgba(212,175,55,.07)}
+.cta-row{display:flex;gap:18px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;border-radius:12px;padding:15px 30px;font-weight:700;letter-spacing:.03em;
+ border:1px solid var(--gold);transition:.2s}
+.btn.gold{background:linear-gradient(120deg,var(--gold),var(--amber));color:#0A0F1E}
+.btn.gold:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(212,175,55,.3)}
+.btn.ghost{color:var(--gold);background:rgba(212,175,55,.08)}
+.btn.ghost:hover{background:rgba(212,175,55,.2)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:70px}
+.stat{background:var(--panel);border:1px solid rgba(212,175,55,.22);border-radius:16px;padding:26px;text-align:center}
+.stat b{display:block;font-family:Georgia,serif;font-size:2.3em;color:var(--amber)}
+.stat span{color:var(--dim);font-size:.88em;letter-spacing:.06em}
+h2{font-family:Georgia,serif;color:var(--gold);font-weight:600;font-size:clamp(1.7em,3.4vw,2.5em);margin-bottom:30px}
+.deck-card{background:var(--panel);border:1px solid rgba(212,175,55,.28);border-radius:22px;padding:44px;margin-bottom:36px;
+ position:relative;overflow:hidden;transition:.25s}
+.deck-card:hover{border-color:rgba(212,175,55,.6);transform:translateY(-3px)}
+.deck-card .no{position:absolute;top:18px;right:30px;font-family:Georgia,serif;font-size:5.5em;color:rgba(212,175,55,.14);font-weight:700}
+.deck-card .lv{color:var(--amber);text-transform:uppercase;letter-spacing:.22em;font-size:.78em;margin-bottom:12px}
+.deck-card h3{font-family:Georgia,serif;color:var(--ink);font-size:clamp(1.3em,2.4vw,1.8em);line-height:1.25;margin-bottom:14px;max-width:26em}
+.deck-card p{color:var(--dim);max-width:52em;margin-bottom:18px}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:22px}
+.tags span{background:rgba(143,183,255,.10);border:1px solid rgba(143,183,255,.3);color:var(--blue);
+ border-radius:8px;padding:4px 12px;font-size:.82em}
+.deck-card .meta{color:var(--dim);font-size:.85em;margin-bottom:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feat{background:var(--panel);border:1px solid rgba(232,236,244,.12);border-radius:16px;padding:26px}
+.feat .ic{font-size:1.7em;margin-bottom:12px;color:var(--gold)}
+.feat b{display:block;color:var(--ink);margin-bottom:8px;font-size:1.02em}
+.feat p{color:var(--dim);font-size:.9em}
+.about{display:flex;gap:34px;align-items:center;flex-wrap:wrap}
+.avatar{width:120px;height:120px;border-radius:50%;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+ font-family:Georgia,serif;font-size:2.2em;color:#0A0F1E;font-weight:700;
+ background:linear-gradient(130deg,var(--gold),var(--amber));box-shadow:0 10px 40px rgba(212,175,55,.35)}
+.about-txt{flex:1;min-width:280px}
+.about-txt p{color:var(--dim);max-width:60em}
+.refs{columns:2;column-gap:46px;font-size:.86em;color:var(--dim)}
+.refs li{margin:0 0 11px 18px;break-inside:avoid}
+.refs a{color:var(--amber);text-decoration:none}
+.refs a:hover{text-decoration:underline}
+.ref-h{color:var(--amber);letter-spacing:.18em;text-transform:uppercase;font-size:.78em;margin:16px 0 10px}
+footer{border-top:1px solid rgba(212,175,55,.2);margin-top:60px;padding:44px 6vw;text-align:center;color:var(--dim);font-size:.9em}
+footer .fb{font-family:Georgia,serif;color:var(--gold);font-size:1.15em;margin-bottom:10px}
+footer a{color:var(--amber);text-decoration:none}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:860px){.grid3{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}
+ .refs{columns:1}nav .links{display:none}}
+@media (prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none}}
+</style></head><body>
+<canvas id="fx"></canvas>
+<nav><a class="brand" href="#top">M<span>·</span>AI Series</a>
+<div class="links"><a href="#overview">Overview</a><a href="#seminar1">Seminar I</a><a href="#seminar2">Seminar II</a>
+<a href="#features">Features</a><a href="#presenter">Presenter</a><a href="#refs">References</a><a href="#contact">Contact</a></div></nav>
+<main id="top">
+<section>
+ <div class="kick">Premium Academic Seminar Series · Debre Tabor University</div>
+ <h1>Mathematics in the Age of AI</h1>
+ <p class="lede">A two-part research seminar series on the mathematics that powers artificial intelligence —
+ and on AI as a force transforming the way mathematics itself is taught and learned.</p>
+ <div class="chip-row"><span class="chip">Presented by Wudneh Tilahun Mengist, MSc</span>
+ <span class="chip">Department of Mathematics, Debre Tabor University</span></div>
+ <div class="cta-row">
+  <a class="btn gold" href="Seminar_I.html">Enter Seminar I →</a>
+  <a class="btn ghost" href="Seminar_II.html">Enter Seminar II →</a>
+ </div>
+ <div class="stats reveal">
+  <div class="stat"><b>2</b><span>Connected seminars</span></div>
+  <div class="stat"><b>98</b><span>Presentation slides</span></div>
+  <div class="stat"><b>7</b><span>Interactive demonstrations</span></div>
+  <div class="stat"><b>20</b><span>Linked academic references</span></div>
+ </div>
+</section>
+
+<section id="overview" class="reveal">
+ <div class="kick">The Series</div>
+ <h2>One foundation, one transformation</h2>
+ <p class="lede">Seminar I establishes the mathematical depth: from vectors and eigenvalues to gradients,
+ backpropagation, attention and physics-informed neural networks. Seminar II builds on that foundation to
+ examine intelligent tutoring systems, knowledge tracing, adaptive feedback, assessment integrity and the
+ systematic-review evidence — with an implementation pathway for Ethiopian higher education.</p>
+</section>
+
+<section id="seminar1" class="reveal">
+ <div class="deck-card"><div class="no">I</div>
+  <div class="lv">Seminar I · 51 slides</div>
+  <h3>From Mathematical Foundations to Artificial Intelligence: The Role of Mathematics in the AI Revolution</h3>
+  <p>A research-level tour of the mathematics inside modern AI: linear algebra and representation,
+  calculus and optimization, probability and statistics, learning dynamics, neural networks, attention and
+  transformers — closing with applications in healthcare, agriculture, transport and scientific machine learning,
+  and a responsible-AI framework.</p>
+  <div class="tags"><span>Linear algebra</span><span>PCA &amp; embeddings</span><span>Gradients &amp; backprop</span>
+  <span>Bayes &amp; base rates</span><span>Gradient descent</span><span>Regularization</span><span>Attention &amp; transformers</span><span>PINNs</span></div>
+  <div class="meta">Interactive: gradient-descent playground · animated 2×2 matrix transform · Bayes base-rate calculator · activation explorer · attention visualizer</div>
+  <a class="btn gold" href="Seminar_I.html">Open Seminar I</a>
+ </div>
+</section>
+
+<section id="seminar2" class="reveal">
+ <div class="deck-card"><div class="no">II</div>
+  <div class="lv">Seminar II · 47 slides</div>
+  <h3>Artificial Intelligence and Machine Learning in Transforming Mathematics Education</h3>
+  <p>How intelligent systems can support mathematical thinking without replacing teachers: learner modelling and
+  knowledge tracing, feedback that advances thinking, proof and problem solving with generative AI, assessment
+  beyond the final answer, systematic-review evidence, risks and the UNESCO teacher framework — ending with a
+  concrete pilot design for Debre Tabor University.</p>
+  <div class="tags"><span>ITS architecture</span><span>Knowledge tracing</span><span>Adaptive feedback</span>
+  <span>Misconception diagnosis</span><span>Assessment design</span><span>Systematic reviews</span><span>UNESCO framework</span><span>DBTU pilot</span></div>
+  <div class="meta">Interactive: knowledge-tracing simulation · systematic-review evidence chart · worked algebra example</div>
+  <a class="btn ghost" href="Seminar_II.html">Open Seminar II</a>
+ </div>
+</section>
+
+<section id="features" class="reveal">
+ <div class="kick">Built for the lecture hall</div>
+ <h2>Presentation features</h2>
+ <div class="grid3">
+  <div class="feat"><div class="ic">∑</div><b>Full mathematical notation</b><p>Every equation renders in proper mathematical typesetting (KaTeX) — from empirical risk minimization to scaled dot-product attention.</p></div>
+  <div class="feat"><div class="ic">◎</div><b>Interactive demonstrations</b><p>Seven live demos: gradient descent, matrix transformations, Bayes updating, activation slopes, attention weights and knowledge tracing.</p></div>
+  <div class="feat"><div class="ic">»</div><b>Deep-linked slides</b><p>Every slide has a stable URL (#s12) — jump straight to any slide from the outline, cite it in handouts, and revisit it during Q&amp;A.</p></div>
+  <div class="feat"><div class="ic">☰</div><b>Clickable outline</b><p>The roadmap and the O overlay navigate directly to any of the slides; the URL deep-links to the current slide.</p></div>
+  <div class="feat"><div class="ic">⛶</div><b>Fullscreen projection</b><p>Press F for full-screen presentation mode; arrows, space, touch swipe and on-screen buttons all navigate.</p></div>
+  <div class="feat"><div class="ic">🔗</div><b>DOI-linked references</b><p>Twenty academic sources with working links, integrated into the slides and collected on each deck's reference slide.</p></div>
+ </div>
+</section>
+
+<section id="presenter" class="reveal">
+ <div class="kick">About the presenter</div>
+ <h2>Wudneh Tilahun Mengist, MSc</h2>
+ <div class="about"><div class="avatar">WT</div>
+ <div class="about-txt"><p>Lecturer in the Department of Mathematics at Debre Tabor University, Ethiopia.
+ His teaching and research interests span mathematical analysis, machine-learning foundations and the design of
+ AI-supported mathematics instruction for Ethiopian higher education. This seminar series is the product of an
+ extended research conversation on how the mathematics of AI and the transformation of mathematics education
+ can be taught together — with rigor, evidence and local relevance.</p>
+ <p style="margin-top:14px">Contact: <a style="color:var(--amber)" href="mailto:wudneh.tilahun@dbtu.edu.et">wudneh.tilahun@dbtu.edu.et</a></p></div></div>
+</section>
+
+<section id="refs" class="reveal">
+ <div class="kick">Academic sources</div>
+ <h2>References</h2>
+ <div class="ref-h">Seminar I — mathematical &amp; computational foundations</div>
+ <ol class="refs"><li>Goodfellow, I., Bengio, Y., &amp; Courville, A. (2016). <i>Deep Learning</i>. MIT Press. <a href="https://www.deeplearningbook.org" target="_blank">deeplearningbook.org</a></li><li>Bishop, C. M. (2006). <i>Pattern Recognition and Machine Learning</i>. Springer.</li><li>Shalev-Shwartz, S., &amp; Ben-David, S. (2014). <i>Understanding Machine Learning: From Theory to Algorithms</i>. Cambridge University Press.</li><li>Hastie, T., Tibshirani, R., &amp; Friedman, J. (2009). <i>The Elements of Statistical Learning</i>, 2nd ed. Springer. <a href="https://hastie.su.domains/ElemStatLearn/" target="_blank">hastie.su.domains/ElemStatLearn</a></li><li>Strang, G. (2018). <i>Matrix Methods in Data Analysis, Signal Processing, and Machine Learning</i>. MIT OpenCourseWare 18.065. <a href="https://www.ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/" target="_blank">ocw.mit.edu</a></li><li>Raissi, M., Perdikaris, P., &amp; Karniadakis, G. E. (2019). Physics-informed neural networks. <i>Journal of Computational Physics</i>, 378, 686–707. <a href="https://doi.org/10.1016/j.jcp.2018.10.045" target="_blank">doi:10.1016/j.jcp.2018.10.045</a></li><li>Karniadakis, G. E., Kevrekidis, I. G., Lu, L., Perdikaris, P., Wang, S., &amp; Yang, L. (2021). Physics-informed machine learning. <i>Nature Reviews Physics</i>, 3, 422–440. <a href="https://doi.org/10.1038/s42254-021-00314-5" target="_blank">doi:10.1038/s42254-021-00314-5</a></li><li>Kingma, D. P., &amp; Welling, M. (2014). Auto-Encoding Variational Bayes. <a href="https://arxiv.org/abs/1412.6980" target="_blank">arXiv:1412.6980</a>.</li><li>NIST (2023). <i>Artificial Intelligence Risk Management Framework (AI RMF 1.0)</i>, NIST AI 100-1. <a href="https://doi.org/10.6028/NIST.AI.100-1" target="_blank">doi:10.6028/NIST.AI.100-1</a></li><li>NOAA (n.d.). Weather Prediction: It's All Math. <a href="https://www.noaa.gov/stories/weather-prediction-its-math" target="_blank">noaa.gov/stories/weather-prediction-its-math</a></li></ol>
+ <div class="ref-h" style="margin-top:30px">Seminar II — mathematics education research &amp; policy</div>
+ <ol class="refs"><li>Son, N. (2024). Intelligent Tutoring Systems in Mathematics Education: A Systematic Literature Review. <a href="https://journal.uitm.edu.my/index.php/VOA/article/view/13413" target="_blank">journal.uitm.edu.my</a></li><li>Niño-Rojas, C. A., et al. (2024). Systematic Review: Trends in Intelligent Tutoring Systems in Mathematics Teaching and Learning. <a href="https://www.institutojubones.edu.ec/ojs/index.php/societec/en/article/view/769" target="_blank">institutojubones.edu.ec (art. 769)</a></li><li>Molemane, N., Mosia, M., &amp; Egara, F. O. (2026). Effectiveness of AI-based tutoring and assessment systems in mathematics education: A systematic review. <i>Discover Education</i>, 5, Article 973. <a href="https://doi.org/10.1007/s44217-026-01872-5" target="_blank">doi:10.1007/s44217-026-01872-5</a></li><li>Corbett, A. T., &amp; Anderson, J. R. (1995). Knowledge tracing: Modeling the acquisition of procedural knowledge. <i>User Modeling and User-Adapted Interaction</i>, 4, 253–278. <a href="https://doi.org/10.1007/BF01099821" target="_blank">doi:10.1007/BF01099821</a></li><li>Piech, C., Bassen, J., Huang, J., et al. (2015). Deep Knowledge Tracing. <i>Advances in Neural Information Processing Systems</i> 28. <a href="https://arxiv.org/abs/1506.05908" target="_blank">arXiv:1506.05908</a>.</li><li>VanLehn, K. (2011). The relative effectiveness of human tutoring, intelligent tutoring systems, and other tutoring systems. <i>Educational Psychology Review</i>, 23(2), 197–247.</li><li>Bloom, B. S. (1984). The 2 sigma problem. <i>Educational Researcher</i>, 13(6), 4–16.</li><li>UNESCO (2023). <i>Guidance for Generative AI in Education and Research</i>. <a href="https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research" target="_blank">unesco.org</a></li><li>UNESCO (2024). <i>AI Competency Framework for Teachers</i>. <a href="https://www.unesco.org/en/articles/ai-competency-framework-teachers" target="_blank">unesco.org</a></li><li>Ethiopian Ministry of Education. Policies and Strategies. <a href="https://moe.gov.et/resources/policies-and-strategies" target="_blank">moe.gov.et</a></li></ol>
+</section>
+</main>
+<footer id="contact">
+ <div class="fb">Mathematics in the Age of AI</div>
+ <div>Wudneh Tilahun Mengist, MSc · Department of Mathematics · Debre Tabor University, Ethiopia</div>
+ <div style="margin-top:6px"><a href="mailto:wudneh.tilahun@dbtu.edu.et">wudneh.tilahun@dbtu.edu.et</a></div>
+ <div style="margin-top:18px;font-size:.85em">© 2026 Wudneh Tilahun Mengist — Premium Academic Seminar Series. Built for university presentation.</div>
+</footer>
+<script>
+(function(){
+ var cv=document.getElementById('fx'),ctx=cv.getContext('2d'),syms=['∑','∂','∇','π','θ','λ','∫','∞','√','Δ','σ','≈','ƒ','ℝ'];
+ var P=[],W,H;function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight}rs();addEventListener('resize',rs);
+ var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ for(var i=0;i<34;i++)P.push({x:Math.random()*W,y:Math.random()*H,s:14+Math.random()*26,
+  v:.15+Math.random()*.5,r:(Math.random()-.5)*.01,a:.05+Math.random()*.16,
+  c:Math.random()<.6?'212,175,55':(Math.random()<.5?'143,183,255':'232,236,244'),t:syms[i%syms.length]});
+ function tick(){ctx.clearRect(0,0,W,H);
+  P.forEach(function(p){p.y-=p.v;p.r&&(p.rn=(p.rn||0)+p.r);
+   if(p.y<-50){p.y=H+50;p.x=Math.random()*W;}
+   ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rn||0);
+   ctx.font=p.s+'px Georgia';ctx.fillStyle='rgba('+p.c+','+p.a+')';ctx.fillText(p.t,0,0);ctx.restore();});
+  if(!RM)requestAnimationFrame(tick);}
+ tick();
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.12});
+ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body></html>

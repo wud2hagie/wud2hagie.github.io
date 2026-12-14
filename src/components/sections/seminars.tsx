@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { ArrowUpRight, BrainCircuit, GraduationCap, BookOpenCheck, ExternalLink } from "lucide-react";
 import { SectionTransition } from "@/components/micro/section-transition";
 
-const SERIES_HOME = "https://math-age-of-ai-kkqf.zai-ai.site/";
+const SERIES_HOME = "/seminars/";
 const SEMINARS = [
   {
     number: "01",
