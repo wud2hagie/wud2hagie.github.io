@@ -4,6 +4,7 @@ import { Hero } from "@/components/sections/hero";
 import { About } from "@/components/sections/about";
 import { NowPage } from "@/components/sections/now";
 import { Projects } from "@/components/sections/projects";
+import { Seminars } from "@/components/sections/seminars";
 import { Blog } from "@/components/sections/blog";
 import { Uses } from "@/components/sections/uses";
 import { Gallery } from "@/components/sections/gallery";
@@ -21,6 +22,7 @@ export default function Home() {
         <About />
         <NowPage />
         <Projects />
+        <Seminars />
         <Blog />
         <Uses />
         <Gallery />
